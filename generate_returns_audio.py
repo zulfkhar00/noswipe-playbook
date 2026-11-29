@@ -1,6 +1,6 @@
 """Sound for "Reason for Return" (season 13), driven by the "audio" block of specs/stories/<id>.json.
 
-    python3 generate_returns_audio.py returns-ep1
+    python3 generate_returns_audio.py returns-ep1  (or returns-ep2)
 
 Silent story, no voices, numpy only. Store-muzak at 92 bpm (4/4): Rhodes chords, fretless bass, brushed shaker, soft vibes; ducks to
 room tone plus one vibes note for the shared moment. Foley: store hum, swipe ticks, pen-chain rattle, pen scrawl, paper slides, pen
@@ -92,6 +92,17 @@ def beam_whoosh():
     return np.sin(2 * np.pi * np.cumsum(500 + 2600 * k) / RATE) * 0.14 * np.sin(np.pi * k) + fft_bp(noise(0.5), 1200, 7000) * np.sin(np.pi * k) * 0.7
 
 
+def bag_slap():
+    t = tt(0.3)
+    return fft_bp(noise(0.3), 120, 1800) * env(t, 0.001, 0.05) * 0.9 + np.sin(2 * np.pi * 95 * t) * env(t, 0.001, 0.09) * 0.6
+
+
+def void_stamp():
+    t = tt(0.5)
+    base = stamp(); base = np.pad(base, (0, max(0, len(t) - len(base))))[:len(t)]
+    return base + np.sin(2 * np.pi * 62 * t) * env(t, 0.001, 0.2) * 0.8 + fft_bp(noise(0.5), 300, 3000) * env(t, 0.001, 0.06) * 0.5
+
+
 def room(st: Stem, a):
     n = len(st.buf); tm = np.arange(n) / RATE
     hum = (np.sin(2 * np.pi * 60 * tm) * 0.5 + np.sin(2 * np.pi * 120 * tm) * 0.3 + np.sin(2 * np.pi * 240 * tm) * 0.05) * 0.012
@@ -125,27 +136,33 @@ def music(st: Stem, a):
         gain = np.ones(len(st.buf)); gain[i0:i1] = 0.0
         gain[i0 - fade:i0] = np.linspace(1, 0, fade); gain[i1:i1 + fade] = np.linspace(0, 1, fade)
         st.buf *= gain
-    for lo, hi in a["musicDuck"]:
-        st.add(lo + 0.5, vibes(84, 2.4), 0.22)
+    for t in a.get("vibesNote") or [lo + 0.5 for lo, _ in a["musicDuck"]]:
+        st.add(t, vibes(84, 2.4), 0.22)
 
 
 def sfx(st: Stem, a):
-    for t in a["swipeTicks"]: st.add(t, tick(), 0.6)
-    for t in a["chainRattle"]: st.add(t, chain_rattle(), 0.6)
-    for lo, hi in a["scrawl"]: st.add(lo, scrawl(hi - lo), 0.55)
-    for t in a["paperSlides"]: st.add(t, slide(0.5), 0.55)
-    for t in a["penTap"]: st.add(t, pen_tap(), 0.8)
-    for t in a["laughSting"]: st.add(t, laugh_sting(), 0.45)
-    for t in a["phoneDrops"]: st.add(t, phone_drop(), 0.8)
-    for t in a["shuffles"]: st.add(t, shuffle(), 0.6)
-    for t in a["paDing"]: st.add(t, pa_ding(), 0.7)
-    for t in a["printer"]: st.add(t, printer(0.9), 0.6)
-    for t in a["gulp"]: st.add(t, gulp(), 0.8)
-    for t in a["beamWhoosh"]: st.add(t - 0.05, beam_whoosh(), 0.8)
-    for i, t in enumerate(a["scannerBeeps"]): st.add(t, beep(1700 + 300 * i), 0.7)
-    for i, t in enumerate(a["cardPops"]): st.add(t, pop(600 + 200 * i), 0.8)
-    for t in a["stamps"]: st.add(t, stamp(), 0.45)
-    for t in a["endChime"]:
+    G = lambda k: a.get(k, [])
+    for t in G("swipeTicks"): st.add(t, tick(), 0.6)
+    for t in G("chainRattle"): st.add(t, chain_rattle(), 0.6)
+    for lo, hi in G("scrawl"): st.add(lo, scrawl(hi - lo), 0.55)
+    for t in G("paperSlides"): st.add(t, slide(0.5), 0.55)
+    for t in G("penTap"): st.add(t, pen_tap(), 0.8)
+    for t in G("laughSting"): st.add(t, laugh_sting(), 0.45)
+    for t in G("phoneDrops"): st.add(t, phone_drop(), 0.8)
+    for t in G("shuffles"): st.add(t, shuffle(), 0.6)
+    for t in G("paDing"): st.add(t, pa_ding(), 0.7)
+    for t in G("printer"): st.add(t, printer(0.9), 0.6)
+    for t in G("gulp"): st.add(t, gulp(), 0.8)
+    for t in G("bagSlap"): st.add(t, bag_slap(), 0.9)
+    for t in G("voidStamp"): st.add(t, void_stamp(), 0.9)
+    for t in G("rewindWhoosh"): st.add(t - 0.05, beam_whoosh()[::-1].copy(), 0.8)
+    for i, t in enumerate(G("reverseBeeps")): st.add(t, beep(2300 - 300 * i), 0.7)
+    for t in G("stampAccepted"): st.add(t, stamp(), 0.8)
+    for t in G("beamWhoosh"): st.add(t - 0.05, beam_whoosh(), 0.8)
+    for i, t in enumerate(G("scannerBeeps")): st.add(t, beep(1700 + 300 * i), 0.7)
+    for i, t in enumerate(G("cardPops")): st.add(t, pop(600 + 200 * i), 0.8)
+    for t in G("stamps"): st.add(t, stamp(), 0.45)
+    for t in G("endChime"):
         for k, m in enumerate([72, 76, 79, 84]): st.add(t + k * 0.1, bell(m), 0.3)
 
 

@@ -39,6 +39,8 @@ import {CABIN1_FPS, CABIN1_FRAMES, Cabin1} from './stories/cabin/ep1';
 import {CABIN2_FPS, CABIN2_FRAMES, Cabin2} from './stories/cabin/ep2';
 import {CABIN3_FPS, CABIN3_FRAMES, Cabin3} from './stories/cabin/ep3';
 import {RETURNS1_FPS, RETURNS1_FRAMES, Returns1} from './stories/returns/ep1';
+import {RETURNS2_FPS, RETURNS2_FRAMES, Returns2} from './stories/returns/ep2';
+import {INSIDE1_FPS, INSIDE1_FRAMES, Inside1} from './stories/inside/ep1';
 import {PIE1_FPS, PIE1_FRAMES, Pie1} from './stories/pie/ep1';
 import {PIE2_FPS, PIE2_FRAMES, Pie2} from './stories/pie/ep2';
 import {PIE3_FPS, PIE3_FRAMES, Pie3} from './stories/pie/ep3';
@@ -95,6 +97,8 @@ export const Root: React.FC = () => (
     <Composition id="Cabin2" component={Cabin2} durationInFrames={CABIN2_FRAMES} fps={CABIN2_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
     <Composition id="Cabin3" component={Cabin3} durationInFrames={CABIN3_FRAMES} fps={CABIN3_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
     <Composition id="Returns1" component={Returns1} durationInFrames={RETURNS1_FRAMES} fps={RETURNS1_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
+    <Composition id="Returns2" component={Returns2} durationInFrames={RETURNS2_FRAMES} fps={RETURNS2_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
+    <Composition id="Inside1" component={Inside1} durationInFrames={INSIDE1_FRAMES} fps={INSIDE1_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
     <Composition id="Pie1" component={Pie1} durationInFrames={PIE1_FRAMES} fps={PIE1_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
     <Composition id="Pie2" component={Pie2} durationInFrames={PIE2_FRAMES} fps={PIE2_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />
     <Composition id="Pie3" component={Pie3} durationInFrames={PIE3_FRAMES} fps={PIE3_FPS} width={1080} height={1920} defaultProps={{hook: 'a' as const}} />

@@ -88,10 +88,14 @@ Change one variable at a time within a format.
 | 2026-11-27 | IG @tinyloveshows | silent story (Cabin Six) | P3 finale hook a (14:30) | the girl I like and I are stuck in a gondola, mid-air. | 1948 (6h) | | 19 | ~45% | 0.1% | 0.0% | | 0.0% | **broke out** on the lit-phones opener after P1-P2 stalled; 27.9% skip; was planned: stakes line; finale opens on lit phones (season killed, wound down) |
 | 2026-11-27 | IG @tinyloveshows | silent story (Pie for Two) | P5 hook a (repeat body, 17:00) | the girl I like at this diner and I just got the check. | 1994 (6h) | | 19 | ~53% | 0.0% | 0.1% | | 0.0% | 23.7% skip; was planned: stakes line |
 | 2026-11-27 | IG @tinyloveshows | silent story (Cabin Six) | P3 finale hook b (repeat body, 20:30) | she caught me swiping. now we're stuck mid-air. | 2152 (3h) | | 18 | ~43% | 0.0% | 0.0% | | 0.0% | broke out; 28.4% skip; was planned: "caught me swiping", catch shown |
-| 2026-11-28 | IG @tinyloveshows | silent story (Pie for Two) | P6 FINALE hook a (12:00) | the girl I like is leaving and I don't know her name. | | | | | | | | | planned: stakes line, lit phones on the sidewalk |
-| 2026-11-28 | IG @tinyloveshows | silent story (Reason for Return, new) | P1 hook b (14:30) | she caught me swiping. now she's reading my return slip. | | | | | | | | | planned: caught-swiping first on a new world (blind hook 8 vs a 6) |
-| 2026-11-28 | IG @tinyloveshows | silent story (Pie for Two) | P6 FINALE hook b (repeat body, 17:00) | she caught me swiping. now her ride is here. | | | | | | | | | planned: catch shown |
-| 2026-11-28 | IG @tinyloveshows | silent story (Reason for Return) | P1 hook a (repeat body, 20:30) | the stranger in the returns line swipes too. | | | | | | | | | planned: who+where |
+| 2026-11-28 | IG @tinyloveshows | silent story (Pie for Two) | P6 FINALE hook a (12:00) | the girl I like is leaving and I don't know her name. | 1418 (12h) | | 13 | ~36% | 0.1% | 0.2% | | 0.0% | breakout, finale softer (33.2% skip); planned: stakes line, lit phones on the sidewalk |
+| 2026-11-28 | IG @tinyloveshows | silent story (Reason for Return, new) | P1 hook b (14:30) | she caught me swiping. now she's reading my return slip. | 1926 (6h) | | 17 | ~48% | 0.0% | 0.0% | | 0.0% | **double down**: 21.4% skip; planned: caught-swiping first on a new world (blind hook 8 vs a 6) |
+| 2026-11-28 | IG @tinyloveshows | silent story (Pie for Two) | P6 FINALE hook b (repeat body, 17:00) | she caught me swiping. now her ride is here. | 1485 (6h) | | 13 | ~36% | 0.1% | 0.1% | | 0.0% | breakout, 29.9% skip; planned: catch shown |
+| 2026-11-28 | IG @tinyloveshows | silent story (Reason for Return) | P1 hook a (repeat body, 20:30) | the stranger in the returns line swipes too. | 2033 (3h) | | 17 | ~48% | 0.0% | 0.1% | | 0.0% | breakout, 23.2% skip; planned: who+where |
+| 2026-11-29 | IG @tinyloveshows | silent story (Reason for Return) | P2 hook a (12:00) | the girl I like in this returns line is reading my slip. | | | | | | | | | planned: stakes line first on the new body |
+| 2026-11-29 | IG @tinyloveshows | silent story (Inside Is Blank, new) | P1 hook b (14:30) | she caught me swiping. now she's reading my blank card. | | | | | | | | | planned: caught-swiping first on a new world |
+| 2026-11-29 | IG @tinyloveshows | silent story (Reason for Return) | P2 hook b (repeat body, 17:00) | she caught me swiping. now she reads my return slip. | | | | | | | | | planned: catch shown |
+| 2026-11-29 | IG @tinyloveshows | silent story (Inside Is Blank) | P1 hook a (repeat body, 20:30) | the stranger in the card aisle swipes too. | | | | | | | | | planned: who+where |
 
 ## Hook patterns (running record)
 
@@ -213,3 +217,9 @@ for every new world. 24h: pie-4-b 1770 / 23.1% beat pie-4-a 1200 / 29.2%; cabin-
 catch shown) now leads a narrowly. Tonight: Pie finale P6 (a first) and new season Reason for Return P1 (b first; a returns line, the day
 after Thanksgiving). Read returns-1-b at 3h against Pie P1 (1.7k) to see if a 6th new world breaks out with the opener. judge_vs_stats (n=69):
 no score predicts views or retention.
+
+**Update 2026-11-29:** 4 of 4 broke out on 11-28 (3-12h reads): returns-1-a 2033 / 23.2% (3h), returns-1-b 1926 / 21.4% (6h), pie-6-a 1418 / 33.2%,
+pie-6-b 1485 / 29.9%. Reason for Return is the 6th new world in a row to break out with the apps-visible frame 1; finales run softer than
+mid-season parts (Pie 6 13 s watch vs P5 20 s). Hook b ("caught me swiping", catch shown) keeps a narrow lead on skip. Shares/saves/comments
+still ~0. Tonight: Returns P2 (a first) and new Season 14 Inside Is Blank P1 (card aisle, b first). judge_vs_stats (n=73): no score
+predicts views or retention (|rho| <= 0.14); the checker rated Inside1 satisfaction 4, a test of whether that score means anything.

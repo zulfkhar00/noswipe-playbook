@@ -1,0 +1,491 @@
+{
+ "id": "returns-ep2",
+ "season": "Reason for Return",
+ "composition": "Returns2",
+ "episode": 2,
+ "title": "One line. Part 2",
+ "note": "Silent. Part 2 works for a viewer who saw no part 1. Frame 1 fully composed, no fade, ONE strip (hook, 0-3.0, y=345, white price-gun sticker with red border). Department-store returns line under a RETURNS sign, bright. Two large faces (him x=270, her x=810, as P1). BOTH phones lit mid-swipe with generic profile-card glow (no app UI), SHARP and BIG at the frame edges (Phone scale 1.5 at x=140 and x=940, y~1030, rot +-8, no blur on the phone body; NearRack moved offscreen). The biggest, brightest object is the yellow return slip on the clipboard between them, 'REASON FOR RETURN: ____', his pen hovering; his clear garment bag with the tagged mint shirt hangs at his side so the shirt is visible. The situation is stated by the strip at 3.0: he is returning a shirt for a date he cancelled and must write ONE line while she watches. Take 1 (4.8-11.0): his NOT MY SIZE. / KEEP IT SIMPLE.; the clerk, deadpan, fetches the SAME mint shirt one size up (hang tag 'L'); her eyebrow goes up; he is stuck with it. VOID stamp slams at 11.0, scanner beam runs BACKWARDS (right to left) and the shot rewinds, TAKE 2 badge, strip 'rewind. take 2.'. Take 2 (13.4-23.0): I WASN'T READY. / YET.; she reads over his shoulder; she writes ONE dark-teal lowercase line in the margin 'yet counts. / take your time.' (pen colour #0A5F63 for contrast on yellow); the clerk reads it, nods once, stamps ACCEPTED; music ducks to room tone plus one vibes note (16.1-22.7). Cliff: PA ding-dong, the clerk raises two cards EXCHANGE and STORE CREDIT; his gulp, her amused brow; beam wipe to the vote board at 25.4 (votes up by 26.0). End card 32.0 with the soft line 32.6. Whenever the slip carries a line it is a WHOLE-FRAME insert (slip ~800 px wide, centred around y=760, Caveat 700 pen drawn in; his navy ALL CAPS, hers dark-teal lowercase; no parentheses; 18 characters per line max). Text only between y=270 and y=1250. All text >= 44 px (Strip min size raised from 34 to 44). No NoSwipe mention in the story (the only mention is the end-card soft line). No real store or place names. Joke is on him; she is warm and equal, never the punchline. Clerk is an adult, silent, deadpan. Strips are first person. P1 polish fixes: sharp, big edge phones; darker teal pen; her gift is ONE clearly gift-wrapped cream box with a tag-red cross ribbon and bow held in both arms (white tote removed, phones go in coat pockets); vote lines are statements, not instructions; soft end line bigger (two lines, Anton 54 px, y 945-1135). P3 plan: A (STORE CREDIT. / HER PICK.) wins; B (EXCHANGE. / ANOTHER SHIRT.) plays first and fails on him.",
+ "duration": 36.0,
+ "hooks": {
+  "a": "the girl I like in this returns line is reading my slip.",
+  "b": "she caught me swiping. now she reads my return slip."
+ },
+ "hookOpening": {
+  "a": [
+   "0.0 both phones lit mid-swipe (sharp, big, at the edges), big yellow slip between them, his pen hovering, shirt bag at his side",
+   "0.5 her eyes drop from her phone to the slip",
+   "1.0 her phone tilts to her chest and she leans toward the slip, her teal pen in her free hand",
+   "1.7 he stops swiping and looks at her, ears flush",
+   "2.2 his pen drops to the box",
+   "2.4 both phones lower out of frame"
+  ],
+  "b": [
+   "0.0 both phones lit mid-swipe (sharp, big, at the edges), big yellow slip between them, shirt bag at his side",
+   "0.5 her eyes drop to his lit screen",
+   "0.8 coral '!' burst above her head (y>=400)",
+   "1.1 he flinches, sweat drop, tilts the phone to his chest",
+   "1.5 she smirks, her own phone still lit, then her eyes go to the slip",
+   "1.7 he looks at the slip",
+   "2.2 his pen drops to the box",
+   "2.4 both phones lower out of frame"
+  ]
+ },
+ "beats": {
+  "swipeStart": 0.2,
+  "glanceA": 0.5,
+  "catchB": 0.8,
+  "flinchB": 1.1,
+  "smirkB": 1.5,
+  "freeze": 1.7,
+  "penDown": 2.2,
+  "phonesDown": 2.4,
+  "ctx": 3.0,
+  "bagUp": 3.1,
+  "slipIn1": 4.8,
+  "write1a": 5.0,
+  "write1b": 5.9,
+  "clerkTurn": 7.3,
+  "shirtBack": 8.3,
+  "browHer": 9.5,
+  "gulp1": 10.2,
+  "voidStamp": 11.0,
+  "beamBack": 11.1,
+  "rewindBadge": 11.7,
+  "slipIn2": 13.4,
+  "write2a": 13.6,
+  "write2b": 14.9,
+  "herLean": 16.1,
+  "herRead": 16.4,
+  "herWrite1": 17.7,
+  "herWrite2": 18.5,
+  "vibes": 19.4,
+  "clerkRead": 19.6,
+  "nod": 20.5,
+  "accepted": 20.8,
+  "shared": 21.6,
+  "paDing": 23.0,
+  "cards": 23.2,
+  "gulp2": 24.2,
+  "brow2": 24.5,
+  "beamWipe": 25.4,
+  "cardA": 25.6,
+  "cardB": 25.75,
+  "voteUp": 26.0,
+  "comment": 25.6,
+  "endcard": 32.0,
+  "endSoft": 32.6
+ },
+ "choices": {
+  "question": "the clerk asks: exchange or store credit. what do I say?",
+  "A": {
+   "l1": "STORE CREDIT.",
+   "l2": "HER PICK."
+  },
+  "B": {
+   "l1": "EXCHANGE.",
+   "l2": "ANOTHER SHIRT."
+  },
+  "why": "Both are his answers to the clerk, not instructions. A hints at a future with her (a credit she gets to spend). A is the PLANNED P3 WINNER. Part 3 (Jam) plays B first and fails on him: he exchanges, the clerk brings a third mint shirt, the register freezes and he stands holding two tagged garment bags while she calmly holds her gift (embarrasses him, never her); VOID + reversed beam, then A carries on into the slip game."
+ },
+ "inserts": [
+  {
+   "id": "slip_front",
+   "from": 0.0,
+   "to": 3.0,
+   "side": "yellow slip on the clipboard, held large between them (not whole-frame)",
+   "lines": [
+    "REASON FOR RETURN: ____"
+   ],
+   "note": "frame 1: printed Courier Prime 700, the biggest and brightest object; box stays blank"
+  },
+  {
+   "id": "slip_his_a",
+   "from": 4.8,
+   "to": 11.0,
+   "side": "whole-frame slip, his navy pen",
+   "lines": [
+    "NOT MY SIZE.",
+    "KEEP IT SIMPLE."
+   ],
+   "note": "writes in 5.0-6.9; held until 7.3; the VOID stamp lands on it at 11.0 (cut back to it for the stamp)"
+  },
+  {
+   "id": "tag_close",
+   "from": 8.3,
+   "to": 9.4,
+   "side": "close-up of the new bag hang tag",
+   "lines": [
+    "L"
+   ],
+   "note": "Anton 60+ px on the red hang tag; his original tag 'M' beside it; same mint shirt, one size up"
+  },
+  {
+   "id": "slip_his_b",
+   "from": 13.4,
+   "to": 16.1,
+   "side": "whole-frame slip, his navy pen",
+   "lines": [
+    "I WASN'T READY.",
+    "YET."
+   ],
+   "note": "writes in 13.6-15.5"
+  },
+  {
+   "id": "slip_hers",
+   "from": 17.7,
+   "to": 19.6,
+   "side": "whole-frame slip, his two lines in navy, her dark-teal pen (#0A5F63) in the margin",
+   "lines": [
+    "yet counts.",
+    "take your time."
+   ],
+   "note": "writes in 17.7-19.3; vibes note lands at 19.4 when it is done"
+  },
+  {
+   "id": "cards",
+   "from": 23.2,
+   "to": 25.4,
+   "side": "clerk holds up two paddle cards",
+   "lines": [
+    "EXCHANGE",
+    "STORE CREDIT"
+   ],
+   "note": "Nunito Sans 900 >= 56 px, white price-gun cards with red border"
+  }
+ ],
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "shot": "Frame 1 two-shot at the line rail: big faces, both phones lit and swiping (sharp, big, edges), the big yellow slip between them, RETURNS sign above; per-hook opening beats; phones lower at 2.4"
+  },
+  {
+   "from": 3.0,
+   "to": 4.8,
+   "shot": "Medium at the counter: clerk with NEXT paddle and ONE LINE ONLY sign, he lifts the bag with the tagged shirt, she stands at his shoulder holding the ribboned gift box"
+  },
+  {
+   "from": 4.8,
+   "to": 7.3,
+   "shot": "Whole-frame slip: NOT MY SIZE. / KEEP IT SIMPLE. writes in, pen chain rattles"
+  },
+  {
+   "from": 7.3,
+   "to": 9.4,
+   "shot": "Clerk turns to a rack, returns with the same mint shirt bag, slaps it down; close-up of the hang tag M beside L"
+  },
+  {
+   "from": 9.4,
+   "to": 11.0,
+   "shot": "Close two-shot: her eyebrow goes up, his gulp and sweat, he holds the shirt (stuck with it)"
+  },
+  {
+   "from": 11.0,
+   "to": 13.4,
+   "shot": "VOID stamp slams on the slip, scanner beam runs backwards, the frame rewinds, TAKE 2 badge"
+  },
+  {
+   "from": 13.4,
+   "to": 16.1,
+   "shot": "Whole-frame slip: I WASN'T READY. / YET. writes in"
+  },
+  {
+   "from": 16.1,
+   "to": 17.7,
+   "shot": "Over-his-shoulder close: her eyes read the slip; music ducks"
+  },
+  {
+   "from": 17.7,
+   "to": 19.6,
+   "shot": "Whole-frame slip: her dark-teal margin line writes in; one vibes note"
+  },
+  {
+   "from": 19.6,
+   "to": 21.4,
+   "shot": "Clerk close: reads slowly, nods once, ACCEPTED stamp slams"
+  },
+  {
+   "from": 21.4,
+   "to": 23.0,
+   "shot": "Close two-shot: one shared look and a small smile each, music groove returns at 22.7"
+  },
+  {
+   "from": 23.0,
+   "to": 25.4,
+   "shot": "Counter: PA ding-dong, clerk raises the EXCHANGE and STORE CREDIT cards; his gulp, her amused brow"
+  },
+  {
+   "from": 25.4,
+   "to": 36.0,
+   "shot": "Scanner-beam wipe to the vote board (two slip cards), then the end card with the soft line"
+  }
+ ],
+ "strips": [
+  {
+   "text": "the girl I like in this returns line is reading my slip.",
+   "from": 0.0,
+   "to": 3.0,
+   "y": 345,
+   "hook": true,
+   "hookProp": "a"
+  },
+  {
+   "text": "she caught me swiping. now she reads my return slip.",
+   "from": 0.0,
+   "to": 3.0,
+   "y": 345,
+   "hook": true,
+   "hookProp": "b"
+  },
+  {
+   "text": "I'm returning a shirt for a date I cancelled.",
+   "from": 3.0,
+   "to": 4.8,
+   "y": 345
+  },
+  {
+   "text": "take 1: the safe line.",
+   "from": 4.8,
+   "to": 7.2,
+   "y": 345
+  },
+  {
+   "text": "the clerk gave me the same shirt. one size up.",
+   "from": 7.3,
+   "to": 9.4,
+   "y": 345
+  },
+  {
+   "text": "her eyebrow went up. I'm stuck with it.",
+   "from": 9.4,
+   "to": 11.0,
+   "y": 345
+  },
+  {
+   "text": "rewind. take 2.",
+   "from": 11.0,
+   "to": 13.4,
+   "y": 345
+  },
+  {
+   "text": "take 2: the honest line.",
+   "from": 13.4,
+   "to": 16.0,
+   "y": 345
+  },
+  {
+   "text": "she read it over my shoulder.",
+   "from": 16.1,
+   "to": 17.6,
+   "y": 345
+  },
+  {
+   "text": "she wrote back in the margin.",
+   "from": 17.7,
+   "to": 19.5,
+   "y": 345
+  },
+  {
+   "text": "the clerk read it. all of it.",
+   "from": 19.6,
+   "to": 20.7,
+   "y": 345
+  },
+  {
+   "text": "stamped. accepted.",
+   "from": 20.8,
+   "to": 22.9,
+   "y": 345
+  },
+  {
+   "text": "now the clerk wants one more answer.",
+   "from": 23.0,
+   "to": 25.3,
+   "y": 345
+  },
+  {
+   "text": "exchange or store credit. what do I say?",
+   "from": 25.6,
+   "to": 32.0,
+   "y": 345
+  },
+  {
+   "text": "comment A or B",
+   "from": 25.6,
+   "to": 32.0,
+   "y": 1170
+  }
+ ],
+ "cards": {
+  "slip_front": "REASON FOR RETURN: ____",
+  "his_a_l1": "NOT MY SIZE.",
+  "his_a_l2": "KEEP IT SIMPLE.",
+  "tag_old": "M",
+  "tag_new": "L",
+  "void_stamp": "VOID",
+  "rewind_badge": "TAKE 2",
+  "his_b_l1": "I WASN'T READY.",
+  "his_b_l2": "YET.",
+  "hers_l1": "yet counts.",
+  "hers_l2": "take your time.",
+  "accepted_stamp": "ACCEPTED",
+  "sign_top": "RETURNS",
+  "counter_sign": "ONE LINE ONLY",
+  "clerk_paddle": "NEXT",
+  "clerk_cards": [
+   "EXCHANGE",
+   "STORE CREDIT"
+  ],
+  "vote_header": "what do I say?",
+  "vote_A": "STORE CREDIT. / HER PICK.",
+  "vote_B": "EXCHANGE. / ANOTHER SHIRT.",
+  "end_card": "reason for return · part 3 · A or B",
+  "end_soft_l1": "tired of swiping?",
+  "end_soft_l2": "noswipe.app · link in bio"
+ },
+ "look": {
+  "palette": {
+   "slipYellow": "#FFE45C",
+   "storeTeal": "#0E8A8F",
+   "penTeal": "#0A5F63",
+   "tagRed": "#E8333C",
+   "navyInk": "#14213D",
+   "cream": "#FFF8E7",
+   "mintShirt": "#8FE3C0",
+   "lavender": "#B9A7FF"
+  },
+  "fonts": {
+   "strips": "Nunito Sans 900 (white price-gun sticker, red border, 52 px, never below 44 px)",
+   "slip_print": "Courier Prime 700",
+   "pen": "Caveat 700 (his navy, her penTeal #0A5F63)",
+   "vote_letters_endcard": "Anton",
+   "end_soft": "Anton 54 px, two lines, cream on an ink pill at y 945-1135 (bigger than P1's 36 px Nunito line), on screen 32.6-36.0"
+  },
+  "cast": {
+   "him": "forest-green parka, bed hair, flushed ears, clear garment bag with a mint shirt and tags, navy ballpoint (ALL CAPS)",
+   "her": "charcoal coat, lavender scarf, high bun, one cream gift box with a tag-red cross ribbon and bow held in both arms (no tote), coral-case phone, dark-teal ballpoint (lowercase)",
+   "clerk": "navy vest, red lanyard, adult, silent and deadpan"
+  },
+  "transition": "scanner beam: a red laser line sweeps across and reveals the next shot with a beep; the rewind is a VOID stamp plus the beam running back (right to left) with a reversed beep trail"
+ },
+ "audio": {
+  "bpm": 92,
+  "meter": "4/4",
+  "groove": [
+   [
+    0,
+    16.1
+   ],
+   [
+    22.7,
+    36.0
+   ]
+  ],
+  "musicDuck": [
+   [
+    16.1,
+    22.7
+   ]
+  ],
+  "roomTone": [
+   [
+    0,
+    36.0
+   ]
+  ],
+  "swipeTicks": [
+   0.2,
+   0.5,
+   0.8,
+   1.1,
+   1.4
+  ],
+  "chainRattle": [
+   5.0,
+   13.6
+  ],
+  "scrawl": [
+   [
+    5.0,
+    6.9
+   ],
+   [
+    13.6,
+    15.5
+   ],
+   [
+    17.7,
+    19.3
+   ]
+  ],
+  "paperSlides": [
+   4.8,
+   13.4
+  ],
+  "bagSlap": [
+   8.3
+  ],
+  "penTap": [
+   2.2
+  ],
+  "voidStamp": [
+   11.0
+  ],
+  "rewindWhoosh": [
+   11.1
+  ],
+  "reverseBeeps": [
+   11.3,
+   11.5,
+   11.7
+  ],
+  "vibesNote": [
+   19.4
+  ],
+  "stampAccepted": [
+   20.8
+  ],
+  "phoneDrops": [
+   2.4,
+   2.55
+  ],
+  "gulp": [
+   10.2,
+   24.2
+  ],
+  "paDing": [
+   23.0
+  ],
+  "beamWhoosh": [
+   25.4
+  ],
+  "scannerBeeps": [
+   25.4,
+   25.6,
+   25.75
+  ],
+  "cardPops": [
+   25.6,
+   25.75
+  ],
+  "stamps": [
+   3.0,
+   4.8,
+   7.3,
+   9.4,
+   11.0,
+   13.4,
+   16.1,
+   17.7,
+   19.6,
+   20.8,
+   23.0,
+   25.6,
+   32.0
+  ],
+  "endChime": [
+   32.0
+  ],
+  "instruments": "store-muzak electric piano at 92 bpm: Rhodes chords, fretless bass, brushed shaker, soft vibes; ducks to room tone plus one vibes note for her margin line (16.1-22.7); store hum room tone; PA ding-dong at the counter and at the cliff"
+ }
+}

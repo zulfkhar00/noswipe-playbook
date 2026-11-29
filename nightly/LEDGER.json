@@ -1776,6 +1776,78 @@
     "want_next": 7,
     "rounds": 1
    }
+  },
+  {
+   "id": "returns-2-a",
+   "day": "2026-11-29",
+   "account": "tinyloveshows",
+   "format": "silent story",
+   "season": "Reason for Return",
+   "episode": 2,
+   "hook": "a",
+   "caption": "The girl I like is reading my return slip. Part 2. Take one got me the same shirt a size up, so we rewound and I wrote the truth. Now the clerk wants exchange or store credit, A or B? #lovestory #meetcute #silentstory #shortstory #blackfriday",
+   "video": "videos/returns-2-a.mp4",
+   "checker": {
+    "clarity": 7,
+    "hook": 5,
+    "satisfaction": 7,
+    "want_next": 6,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "inside-1-b",
+   "day": "2026-11-29",
+   "account": "tinyloveshows",
+   "format": "silent story",
+   "season": "Inside Is Blank",
+   "episode": 1,
+   "hook": "b",
+   "caption": "She caught me swiping over a blank card. Part 1. Mine is for my mum, hers is for her dad, and neither has a word in it. What do I write inside, A or B? #datingapps #christmas #lovestory #silentstory #meetcute",
+   "video": "videos/inside-1-b.mp4",
+   "checker": {
+    "clarity": 7,
+    "hook": 6,
+    "satisfaction": 4,
+    "want_next": 6,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "returns-2-b",
+   "day": "2026-11-29",
+   "account": "tinyloveshows",
+   "format": "silent story",
+   "season": "Reason for Return",
+   "episode": 2,
+   "hook": "b",
+   "caption": "I got caught swiping. Now she reads my slip. Part 2. She wrote one line back in the margin. Now the clerk wants exchange or store credit, A or B? #datingapps #lovestory #meetcute #silentstory #shortstory",
+   "video": "videos/returns-2-b.mp4",
+   "checker": {
+    "clarity": 7,
+    "hook": 7,
+    "satisfaction": 7,
+    "want_next": 6,
+    "rounds": 1
+   }
+  },
+  {
+   "id": "inside-1-a",
+   "day": "2026-11-29",
+   "account": "tinyloveshows",
+   "format": "silent story",
+   "season": "Inside Is Blank",
+   "episode": 1,
+   "hook": "a",
+   "caption": "The stranger in my card aisle swipes too. Part 1. My card for mum is blank, and so is hers for her dad. She wants one real line from me. What do I write inside, A or B? #christmas #meetcute #strangerstolovers #silentstory #datingapps",
+   "video": "videos/inside-1-a.mp4",
+   "checker": {
+    "clarity": 7,
+    "hook": 5,
+    "satisfaction": 4,
+    "want_next": 6,
+    "rounds": 1
+   }
   }
  ]
 }

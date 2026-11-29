@@ -1,0 +1,420 @@
+{
+ "id": "inside-ep1",
+ "season": "Inside Is Blank",
+ "composition": "Inside1",
+ "episode": 1,
+ "title": "Blank. Part 1",
+ "note": "Silent. Frame 1 fully composed, no fade, ONE strip (hook, 0-3.0, y=345, ivory shelf-tag sticker with a gold-foil border). A drugstore holiday card aisle under a CARDS sign, bright, racks of cards behind. Two large faces: his phone lit mid-swipe (generic profile-card glow, no UI; thumb flicks 0.2-1.4), her phone lit too (teal case). The biggest, brightest object: an open holiday card propped on the rack ledge between them, gold-foil BLANK INSIDE seal on the left panel, right panel empty ivory; his plum marker hovers over it with the cap in his teeth. Season opener: no take 1, no rewind. Own payoff before the cliff: she reads his safe line, asks for one real thing, he is caught (he swiped instead of calling his mum), her own confession 'mine's for dad. also blank.' and one shared laugh (15.1), then both phones go in their pockets (16.4, 16.9). Cliff: she unclips her pen and holds it out, he gulps, she raises a brow; card-fold wipe to the vote board by 24.8 s. Whenever the card carries a line it is a WHOLE-FRAME insert (the blank right panel ~800 px wide, centred around y=760, hand-lettered and drawn in; his plum Permanent Marker ALL CAPS, hers blue Caveat lowercase; no parentheses; 18 characters per line max). Text only between y=270 and y=1250. All text at least 44 px. No NoSwipe mention. No real store, brand or place names. Joke is on him (he writes the same line every year and swiped instead of calling his mum); she is warm and equal with her own honest line; never 'she ghosted me'. Names withheld until part 6. Strips are first person. Part 1 only: no rewind, no SEALED stamp. Audio key names are legacy from returns-ep1: chainRattle = pen-cap clicks, paDing = drugstore PA ding, printer = her pen unclip, beamWhoosh = card-fold whoosh, scannerBeeps = foil chip chimes.",
+ "duration": 36.0,
+ "hooks": {
+  "a": "the stranger in the card aisle swipes too.",
+  "b": "she caught me swiping. now she's reading my blank card."
+ },
+ "hookOpening": {
+  "a": [
+   "0.9 she sneaks a sideways glance at the card; her lit phone tilts toward her chest",
+   "1.7 he stops swiping and looks at the blank card",
+   "2.1 the pen cap drops from his teeth and the marker lowers to the card"
+  ],
+  "b": [
+   "0.5 her eyes drop to his lit screen",
+   "0.8 peppermint '!' burst above her head (y>=400)",
+   "1.1 he flinches, sweat drop, tilts the phone to his chest",
+   "1.5 she smirks, her own phone still lit (they caught each other)",
+   "1.7 he looks at the blank card",
+   "2.1 the pen cap drops from his teeth and the marker lowers to the card"
+  ]
+ },
+ "beats": {
+  "swipeStart": 0.2,
+  "glanceA": 0.9,
+  "catchB": 0.8,
+  "flinchB": 1.1,
+  "freeze": 1.7,
+  "penDown": 2.1,
+  "bagUp": 3.3,
+  "tagClose": 4.2,
+  "slipIn": 5.4,
+  "write1": 5.6,
+  "chainRattle": 5.6,
+  "herLean": 8.0,
+  "write2": 8.5,
+  "nod": 10.3,
+  "sweat": 10.4,
+  "calendar": 11.0,
+  "xMark": 11.6,
+  "write3": 13.1,
+  "read3": 14.6,
+  "laugh": 15.1,
+  "phoneHers": 16.4,
+  "phoneHis": 16.9,
+  "lineMove1": 18.6,
+  "lineMove2": 19.4,
+  "lineMove3": 20.2,
+  "next": 20.8,
+  "printer": 21.5,
+  "gulp": 22.2,
+  "brow": 22.8,
+  "beamWipe": 24.6,
+  "cardA": 24.8,
+  "cardB": 24.95,
+  "voteUp": 25.2,
+  "comment": 24.8,
+  "endcard": 32.0,
+  "endSoft": 32.6
+ },
+ "choices": {
+  "question": "what do I write inside?",
+  "A": {
+   "l1": "LOVE YOU.",
+   "l2": "SEE YOU SOON."
+  },
+  "B": {
+   "l1": "SORRY I DIDN'T",
+   "l2": "CALL. DINNER?"
+  },
+  "why": "Both about him. A is the comfortable promise he can't keep (he never called), B the honest apology with a real invite. B is the planned winner. Part 2 plays A first and fails on him (she asks 'when?' with a raised brow and the crossed-out CALL MUM chips flutter back), SEALED stamp and the card-fold running backwards as the rewind, then B carries on."
+ },
+ "inserts": [
+  {
+   "id": "card_front",
+   "from": 0.0,
+   "to": 5.3,
+   "side": "open card propped on the rack ledge between them, held large (not whole-frame)",
+   "lines": [
+    "BLANK INSIDE"
+   ],
+   "note": "frame 1: gold-foil seal in Gelasio 700 on the left panel, the biggest and brightest object; right panel stays blank"
+  },
+  {
+   "id": "card_his",
+   "from": 5.4,
+   "to": 7.9,
+   "side": "whole-frame blank panel, his plum marker",
+   "lines": [
+    "MERRY",
+    "CHRISTMAS."
+   ],
+   "note": "writes in 5.6-7.4"
+  },
+  {
+   "id": "card_hers_1",
+   "from": 8.0,
+   "to": 10.9,
+   "side": "whole-frame panel, her blue pen in the margin below his line",
+   "lines": [
+    "one real",
+    "thing?"
+   ],
+   "note": "writes in 8.5-9.9; his sweat and nod cut in at 10.3"
+  },
+  {
+   "id": "calendar",
+   "from": 11.0,
+   "to": 13.0,
+   "side": "crumpled sticky note pulled from his pocket, on a generic calendar square",
+   "lines": [
+    "CALL MUM",
+    "THU FRI SUN"
+   ],
+   "note": "his marker crosses out THU at 11.6, FRI at 12.0, SUN at 12.4; generic, no app UI"
+  },
+  {
+   "id": "card_hers_2",
+   "from": 13.0,
+   "to": 15.0,
+   "side": "whole-frame panel, her blue pen",
+   "lines": [
+    "mine's for dad.",
+    "also blank."
+   ],
+   "note": "writes in 13.1-14.5; held until 15.0"
+  }
+ ],
+ "shots": [
+  {
+   "from": 0.0,
+   "to": 3.1,
+   "shot": "Frame 1 two-shot at the card rack: big faces, both phones lit and swiping, the big open BLANK INSIDE card between them, CARDS sign above; per-hook opening beats; he looks at the card at 1.7"
+  },
+  {
+   "from": 3.1,
+   "to": 5.3,
+   "shot": "Medium: he lifts the card off the ledge, front panel in foil; close-up on the empty right panel, cap still in his teeth"
+  },
+  {
+   "from": 5.3,
+   "to": 8.0,
+   "shot": "Whole-frame panel: MERRY / CHRISTMAS. writes in, pen-cap clicks"
+  },
+  {
+   "from": 8.0,
+   "to": 11.0,
+   "shot": "Whole-frame panel: her blue line 'one real / thing?' below his; cut to his sweat and nod"
+  },
+  {
+   "from": 11.0,
+   "to": 13.0,
+   "shot": "Sticky note CALL MUM, his marker crosses out THU, FRI, SUN"
+  },
+  {
+   "from": 13.0,
+   "to": 15.1,
+   "shot": "Whole-frame panel: mine's for dad. / also blank. writes in"
+  },
+  {
+   "from": 15.1,
+   "to": 16.2,
+   "shot": "Close two-shot: she laughs behind her hand, he laughs and drops his shoulders (payoff)"
+  },
+  {
+   "from": 16.2,
+   "to": 18.5,
+   "shot": "Close: her phone into her coat pocket, his phone into his sweater pocket; glow dies; music ducked"
+  },
+  {
+   "from": 18.5,
+   "to": 20.8,
+   "shot": "Rack-browse montage with motion blur: they pull and read three cards in a row, shaking heads; a stock clerk with a price gun passes behind"
+  },
+  {
+   "from": 20.8,
+   "to": 24.6,
+   "shot": "Close: PA ding, she unclips her pen and holds it out over the blank panel; his gulp; her encouraging brow"
+  },
+  {
+   "from": 24.6,
+   "to": 36.0,
+   "shot": "Card-fold wipe to the vote board (two open-card tiles), then the end card with the soft line"
+  }
+ ],
+ "strips": [
+  {
+   "text": "the stranger in the card aisle swipes too.",
+   "from": 0.0,
+   "to": 3.0,
+   "y": 345,
+   "hook": true,
+   "hookProp": "a"
+  },
+  {
+   "text": "she caught me swiping. now she's reading my blank card.",
+   "from": 0.0,
+   "to": 3.0,
+   "y": 345,
+   "hook": true,
+   "hookProp": "b"
+  },
+  {
+   "text": "a card for my mum. the inside is blank.",
+   "from": 3.1,
+   "to": 5.2,
+   "y": 345
+  },
+  {
+   "text": "I wrote what I always write.",
+   "from": 5.3,
+   "to": 7.9,
+   "y": 345
+  },
+  {
+   "text": "she read it. she wanted more.",
+   "from": 8.0,
+   "to": 10.9,
+   "y": 345
+  },
+  {
+   "text": "I said I'd call. I swiped instead.",
+   "from": 11.0,
+   "to": 13.0,
+   "y": 345
+  },
+  {
+   "text": "her turn to be honest.",
+   "from": 13.1,
+   "to": 15.0,
+   "y": 345
+  },
+  {
+   "text": "phones in pockets. both of us.",
+   "from": 16.2,
+   "to": 18.4,
+   "y": 345
+  },
+  {
+   "text": "we read every card. none said it.",
+   "from": 18.6,
+   "to": 20.7,
+   "y": 345
+  },
+  {
+   "text": "she handed me her pen. my turn.",
+   "from": 20.8,
+   "to": 24.5,
+   "y": 345
+  },
+  {
+   "text": "what do I write inside?",
+   "from": 24.8,
+   "to": 32.0,
+   "y": 345
+  },
+  {
+   "text": "comment A or B",
+   "from": 24.8,
+   "to": 32.0,
+   "y": 1170
+  }
+ ],
+ "cards": {
+  "card_front": "BLANK INSIDE",
+  "his_1": "MERRY / CHRISTMAS.",
+  "hers_1": "one real / thing?",
+  "calendar": "CALL MUM / THU FRI SUN (all crossed out)",
+  "hers_2_l1": "mine's for dad.",
+  "hers_2_l2": "also blank.",
+  "sign_top": "CARDS",
+  "counter_sign": "BLANK INSIDE",
+  "clerk_paddle": "PA ding-dong (audio only, no text)",
+  "vote_header": "what do I write?",
+  "end_card": "inside is blank · part 2 · A or B",
+  "end_soft": "tired of swiping? noswipe.app · link in bio"
+ },
+ "look": {
+  "palette": {
+   "plumInk": "#2A1245",
+   "berryWall": "#8E2F7A",
+   "foilGold": "#F4B72C",
+   "peppermint": "#FF5F7E",
+   "ivory": "#FBF3E2",
+   "pistachio": "#BFE07A",
+   "frost": "#CFE6FF",
+   "penBlue": "#2457D6",
+   "mustardCoat": "#D9A21B"
+  },
+  "fonts": {
+   "strips": "Nunito Sans 900 (ivory shelf-tag sticker, gold-foil border, ~56 px)",
+   "slip_print": "Gelasio 700 (foil seal and printed card text)",
+   "pen": "his Permanent Marker 400 plum ALL CAPS; hers Caveat 700 blue lowercase (both at least 96 px in inserts)",
+   "vote_letters_endcard": "Anton",
+   "end_soft": "Nunito Sans 800 (~46 px, under the end card text, y 940-1020)"
+  },
+  "cast": {
+   "him": "red-and-cream reindeer-knit holiday sweater, bed hair, flushed ears, marker cap in his teeth, plum marker (ALL CAPS), crumpled sticky note in his pocket",
+   "her": "mustard duffle coat with toggles, coral earmuffs, side braid, wrapping-paper roll under one arm, teal-case phone, blue pen (lowercase)",
+   "clerk": "teal apron, price gun, adult, silent and deadpan, background cameo only (18.5-20.8)"
+  },
+  "transition": "card fold: the frame folds open like a greeting card on a vertical hinge, with a foil glint on the edge and a soft paper shadow, revealing the next shot with a tinny chip chime; a SEALED stamp plus the card folding shut backwards is the rewind (part 2+)"
+ },
+ "audio": {
+  "bpm": 100,
+  "meter": "4/4",
+  "groove": [
+   [
+    0,
+    14.9
+   ],
+   [
+    18.4,
+    36.0
+   ]
+  ],
+  "musicDuck": [
+   [
+    14.9,
+    18.4
+   ]
+  ],
+  "roomTone": [
+   [
+    0,
+    36.0
+   ]
+  ],
+  "swipeTicks": [
+   0.2,
+   0.5,
+   0.8,
+   1.1,
+   1.4
+  ],
+  "chainRattle": [
+   5.6,
+   8.5,
+   13.1
+  ],
+  "scrawl": [
+   [
+    5.6,
+    7.4
+   ],
+   [
+    8.5,
+    9.9
+   ],
+   [
+    13.1,
+    14.5
+   ]
+  ],
+  "paperSlides": [
+   5.4,
+   8.0,
+   21.5
+  ],
+  "penTap": [
+   11.6,
+   12.0,
+   12.4
+  ],
+  "laughSting": [
+   15.1
+  ],
+  "phoneDrops": [
+   16.4,
+   16.9
+  ],
+  "shuffles": [
+   18.6,
+   19.4,
+   20.2
+  ],
+  "paDing": [
+   20.8
+  ],
+  "printer": [
+   21.5
+  ],
+  "gulp": [
+   22.2
+  ],
+  "beamWhoosh": [
+   24.6
+  ],
+  "scannerBeeps": [
+   24.6,
+   24.8,
+   24.95
+  ],
+  "cardPops": [
+   24.8,
+   24.95
+  ],
+  "stamps": [
+   3.1,
+   5.3,
+   8.0,
+   11.0,
+   13.1,
+   16.2,
+   18.6,
+   20.8,
+   24.8,
+   32.0
+  ],
+  "endChime": [
+   32.0
+  ],
+  "instruments": "music-box and toy-piano carol at 100 bpm (an original 8-bar tune, no known carol), sleigh-bell shaker, soft upright bass; a tinny greeting-card chip-tune sting on each card fold; ducks to store hum plus one music-box note for the shared moment; drugstore PA ding-dong at 20.8"
+ }
+}

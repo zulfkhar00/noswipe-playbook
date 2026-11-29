@@ -12,7 +12,7 @@ export type {Cam, CamKey} from '../whites/world';
 // Slips: Courier Prime 700 print, Caveat 700 pen (his navy ALL CAPS, hers teal lowercase). Transition: the scanner beam.
 
 export const C = {
-  ink: '#14213D', teal: '#0E8A8F', tealDeep: '#0A6468', tagRed: '#E8333C', slip: '#FFE45C', slipDeep: '#F2C92E', cream: '#FFF8E7', mint: '#8FE3C0', mintDeep: '#5CC49B',
+  ink: '#14213D', teal: '#0E8A8F', tealDeep: '#0A6468', penTeal: '#0A5F63', tagRed: '#E8333C', slip: '#FFE45C', slipDeep: '#F2C92E', cream: '#FFF8E7', mint: '#8FE3C0', mintDeep: '#5CC49B',
   lav: '#B9A7FF', lavDeep: '#8E79E6', parka: '#2F7A4A', parkaDeep: '#1F5A34', char: '#3A4152', charLite: '#566074', coral: '#FF7A6B', skinHim: '#F3BC94', skinHer: '#B97B56',
   skinClerk: '#D9A27C', hairHim: '#5B3A22', hairHer: '#2A1812', floorA: '#F4EEFF', floorB: '#DCD2FF', glow: '#E7DEFF', flush: '#F2655A', wall: '#FFF3D6', steel: '#C9D3DC', white: '#FFFFFF',
 };
@@ -204,10 +204,10 @@ export const Arm: React.FC<{who: 'him' | 'her' | 'clerk'; sx: number; sy: number
 };
 
 // ---------------------------------------------------------------------------------------- phone (generic glowing card, no UI)
-export const Phone: React.FC<{x: number; y: number; rot?: number; scale?: number; lit?: number; p?: number; dir?: number; thumb?: number; caseColor?: string; id: string; skin?: string}> = ({x, y, rot = 0, scale = 1, lit = 1, p = 0, dir = 1, thumb = 1, caseColor = '#222B45', id, skin = C.skinHim}) => {
+export const Phone: React.FC<{x: number; y: number; rot?: number; scale?: number; lit?: number; p?: number; dir?: number; thumb?: number; caseColor?: string; id: string; skin?: string; halo?: number}> = ({x, y, rot = 0, scale = 1, lit = 1, p = 0, dir = 1, thumb = 1, caseColor = '#222B45', id, skin = C.skinHim, halo = 1}) => {
   const off = dir * p * 130, rr = dir * p * 18;
   return <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${scale})`}>
-    <ellipse cx={0} cy={0} rx={400} ry={400} fill="url(#haloPhone)" opacity={lit} />
+    <ellipse cx={0} cy={0} rx={400} ry={400} fill="url(#haloPhone)" opacity={lit * halo} />
     <rect x={-80} y={-146} width={160} height={292} rx={30} fill={caseColor} stroke={C.ink} strokeWidth={8} />
     <clipPath id={`scr${id}`}><rect x={-66} y={-132} width={132} height={264} rx={20} /></clipPath>
     <g clipPath={`url(#scr${id})`}>
@@ -296,7 +296,7 @@ export const Strip: React.FC<{text: string; y: number; age: number; out?: number
       const w = width(ls, s);
       if (w < best) { best = w; lines = ls; }
     }
-    while (s > 34 && width(lines, s) > inner) s -= 2;
+    while (s > 44 && width(lines, s) > inner) s -= 2;
   }
   const lh = s * 1.16, h = lines.length * lh + 44, w = Math.min(maxW, width(lines, s) + 80);
   if (y < 600) y = Math.max(y, 290 + h / 2);
@@ -312,13 +312,80 @@ export const Strip: React.FC<{text: string; y: number; age: number; out?: number
 
 // ---------------------------------------------------------------------------------------- scanner beam
 export const BEAM_DUR = 0.5;
-export const Beam: React.FC<{k: number}> = ({k}) => {
+export const Beam: React.FC<{k: number; rev?: boolean}> = ({k, rev = false}) => {
   const x = lerp(-30, 1110, smooth(k, 0, 1));
-  return <g>
+  return <g transform={rev ? 'translate(1080 0) scale(-1 1)' : undefined}>
     <rect x={x - 220} y={-50} width={220} height={2020} fill="url(#beamG)" />
     <rect x={x - 14} y={-50} width={28} height={2020} fill={C.tagRed} opacity={0.5} filter="url(#blurGlow)" />
     <rect x={x - 5} y={-50} width={10} height={2020} fill={C.tagRed} />
     <rect x={x - 2} y={-50} width={4} height={2020} fill="#fff" opacity={0.9} />
+  </g>;
+};
+
+const slam = (age: number) => { const k = clamp(age / 0.3); return k <= 0 ? 0 : 1 + Math.sin(k * Math.PI * 1.5) * Math.exp(-k * 4.2) * 0.35 - Math.exp(-k * 9) * (1 - k); };
+
+/** rubber stamp slammed on a surface: red double-border word, rotated; drops in from big. */
+export const RubberStamp: React.FC<{word: string; age: number; x: number; y: number; rot?: number; size?: number; color?: string}> = ({word, age, x, y, rot = -9, size = 190, color = C.tagRed}) => {
+  if (age < 0) return null;
+  const k = clamp(age / 0.16);
+  const sc = lerp(2.6, 1, k) * (1 + 0.06 * Math.sin(clamp((age - 0.16) / 0.3) * Math.PI));
+  const w = textW(word, `${size}px ${ANTON}`) + 90, h = size * 1.1 + 60;
+  const shake = age > 0.16 && age < 0.5 ? Math.sin(age * 90) * 4 * (1 - (age - 0.16) / 0.34) : 0;
+  return <g transform={`translate(${x + shake} ${y}) rotate(${rot}) scale(${sc})`} opacity={clamp(age / 0.06)}>
+    <rect x={-w / 2 + 8} y={-h / 2 + 12} width={w} height={h} rx={18} fill={C.ink} opacity={0.35} />
+    <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill={C.cream} opacity={0.82} />
+    <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill="none" stroke={color} strokeWidth={14} />
+    <rect x={-w / 2 + 16} y={-h / 2 + 16} width={w - 32} height={h - 32} rx={8} fill="none" stroke={color} strokeWidth={5} />
+    <text x={0} y={size * 0.37} textAnchor="middle" fontFamily={ANTON} fontSize={size} fill={color} letterSpacing={6}>{word}</text>
+  </g>;
+};
+export const VoidStamp: React.FC<{age: number; x?: number; y?: number}> = ({age, x = 540, y = 850}) => <RubberStamp word="VOID" age={age} x={x} y={y} rot={-10} size={250} />;
+export const AcceptedStamp: React.FC<{age: number; x?: number; y?: number}> = ({age, x = 540, y = 960}) => <RubberStamp word="ACCEPTED" age={age} x={x} y={y} rot={-8} size={150} color="#C2262E" />;
+
+/** TAKE 2 clapper badge + rewind chevrons */
+export const TakeBadge: React.FC<{age: number; x?: number; y?: number}> = ({age, x = 540, y = 600}) => {
+  const sp = slam(age);
+  if (sp <= 0) return null;
+  return <g transform={`translate(${x} ${y}) rotate(-5) scale(${sp})`}>
+    <rect x={-250 + 10} y={-80 + 14} width={500} height={170} rx={18} fill={C.ink} opacity={0.4} />
+    <rect x={-250} y={-80} width={500} height={170} rx={18} fill={C.ink} />
+    <rect x={-250} y={-80} width={500} height={48} rx={14} fill="#fff" />
+    {[-210, -130, -50, 30, 110, 190].map((xx) => <path key={xx} d={`M ${xx} -80 L ${xx + 40} -80 L ${xx + 20} -32 L ${xx - 20} -32 Z`} fill={C.ink} />)}
+    <text x={0} y={72} textAnchor="middle" fontFamily={ANTON} fontSize={104} fill="#fff" letterSpacing={5}>TAKE 2</text>
+    <g transform="translate(-196 20)" fill={C.tagRed}><path d="M 0 0 L 26 -20 L 26 20 Z M 26 0 L 52 -20 L 52 20 Z" /></g>
+  </g>;
+};
+
+/** hang tag with a big size letter */
+export const SizeTag: React.FC<{x: number; y: number; letter: string; s?: number; rot?: number}> = ({x, y, letter, s = 1, rot = 0}) => <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+  <path d="M 0 -120 L 0 -60" stroke={C.ink} strokeWidth={6} />
+  <path d="M -80 -60 L 80 -60 L 80 150 L -80 150 Z" fill={C.ink} opacity={0.35} transform="translate(8 12)" />
+  <path d="M -80 -60 L 80 -60 L 80 150 L -80 150 Z" fill={C.tagRed} stroke={C.ink} strokeWidth={8} strokeLinejoin="round" />
+  <circle cx={0} cy={-34} r={11} fill={C.cream} stroke={C.ink} strokeWidth={5} />
+  <rect x={-60} y={-4} width={120} height={140} rx={8} fill="#fff" stroke={C.ink} strokeWidth={5} />
+  <text x={0} y={108} textAnchor="middle" fontFamily={ANTON} fontSize={132} fill={C.ink}>{letter}</text>
+</g>;
+
+/** one cream gift box, tag-red cross ribbon and bow (origin = box centre) */
+export const GiftBox: React.FC<{x: number; y: number; rot?: number; s?: number}> = ({x, y, rot = 0, s = 1}) => <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+  <rect x={-122 + 8} y={-96 + 12} width={250} height={200} rx={10} fill={C.ink} opacity={0.3} />
+  <rect x={-125} y={-100} width={250} height={200} rx={10} fill={C.cream} stroke={C.ink} strokeWidth={8} />
+  <rect x={-125} y={-100} width={250} height={36} rx={8} fill="#F1E6C8" stroke={C.ink} strokeWidth={8} />
+  <rect x={-24} y={-100} width={48} height={200} fill={C.tagRed} stroke={C.ink} strokeWidth={6} />
+  <rect x={-125} y={-20} width={250} height={48} fill={C.tagRed} stroke={C.ink} strokeWidth={6} />
+  <rect x={-24} y={-20} width={48} height={48} fill="#C2262E" />
+  <path d="M 0 -104 C -70 -190 -118 -120 -70 -96 Z M 0 -104 C 70 -190 118 -120 70 -96 Z" fill={C.tagRed} stroke={C.ink} strokeWidth={7} strokeLinejoin="round" />
+  <circle cx={0} cy={-104} r={20} fill="#C2262E" stroke={C.ink} strokeWidth={6} />
+</g>;
+
+/** white price-gun card with a red border (clerk's paddle cards) */
+export const PaddleCard: React.FC<{x: number; y: number; text: string; rot?: number; w?: number; size?: number; age: number}> = ({x, y, text, rot = 0, w = 440, size = 62, age}) => {
+  const sp = slam(age);
+  if (sp <= 0) return null;
+  return <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sp})`}>
+    <rect x={-w / 2 + 8} y={-90 + 12} width={w} height={190} rx={14} fill={C.ink} opacity={0.4} />
+    <rect x={-w / 2} y={-90} width={w} height={190} rx={14} fill="#fff" stroke={C.tagRed} strokeWidth={9} />
+    <text x={0} y={size * 0.36 + 5} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={size} fill={C.ink}>{text}</text>
   </g>;
 };
 
@@ -342,30 +409,37 @@ export const VoteSlip: React.FC<{letter: string; l1: string; l2: string; y: numb
   </g>;
 };
 
-export const EndCard: React.FC<{a: number; t: number; soft: number}> = ({a, t, soft}) => {
+export const EndCard: React.FC<{a: number; t: number; soft: number; pill?: string; softLines?: [string, string]}> = ({a, t, soft, pill, softLines}) => {
   const pop = (d: number) => { const k = clamp((a - d) / 0.3); return k <= 0 ? 0 : 1 + Math.sin(k * Math.PI * 1.5) * Math.exp(-k * 4.2) * 0.4 - Math.exp(-k * 9) * (1 - k); };
-  const pillT = 'part 2 · A or B';
-  const pw = textW(pillT, `900 62px ${SANS}`) + 90;
+  const pillT = pill ?? 'part 2 · A or B';
+  const pfs = Math.max(44, Math.min(62, Math.floor((900 / textW(pillT, `900 62px ${SANS}`)) * 62)));
+  const pw = textW(pillT, `900 ${pfs}px ${SANS}`) + 90;
   const softT = 'tired of swiping? noswipe.app · link in bio';
   const sfs = Math.min(36, Math.floor((900 / textW(softT, `800 36px ${SANS}`)) * 36));
   const sw = textW(softT, `800 ${sfs}px ${SANS}`) + 70;
+  const aw = softLines ? Math.max(...softLines.map((l) => textW(l, `54px ${ANTON}`))) + 130 : 0;
+  const py = softLines ? 880 : 925, sy = softLines ? 640 - 40 : 640;
   return <g>
     <Far t={t} dim={0.1} />
-    <g transform={`translate(540 640) scale(${pop(0)})`}>
+    <g transform={`translate(540 ${sy}) scale(${pop(0)})`}>
       <Slip w={900} h={420} rot={-1.5} glow={0.6}>
         <text x={0} y={-30} textAnchor="middle" fontFamily={ANTON} fontSize={150} fill={C.ink} letterSpacing={3}>REASON FOR</text>
         <text x={0} y={120} textAnchor="middle" fontFamily={ANTON} fontSize={150} fill={C.tagRed} letterSpacing={3}>RETURN</text>
       </Slip>
     </g>
-    <g transform={`translate(540 925) scale(${pop(0.2)})`}>
+    <g transform={`translate(540 ${py}) scale(${pop(0.2)})`}>
       <rect x={-pw / 2 + 8} y={-52 + 10} width={pw} height={104} rx={16} fill={C.ink} opacity={0.4} />
       <rect x={-pw / 2} y={-52} width={pw} height={104} rx={16} fill="#fff" stroke={C.tagRed} strokeWidth={8} />
-      <text x={0} y={22} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={62} fill={C.ink}>{pillT}</text>
+      <text x={0} y={pfs * 0.35} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={pfs} fill={C.ink}>{pillT}</text>
     </g>
-    <g transform={`translate(540 1075)`} opacity={soft}>
+    {softLines ? <g opacity={soft}>
+      <rect x={540 - aw / 2} y={945} width={aw} height={190} rx={50} fill={C.ink} opacity={0.92} />
+      <text x={540} y={1024} textAnchor="middle" fontFamily={ANTON} fontSize={54} fill={C.cream} letterSpacing={1.5}>{softLines[0]}</text>
+      <text x={540} y={1100} textAnchor="middle" fontFamily={ANTON} fontSize={54} fill={C.cream} letterSpacing={1.5}>{softLines[1]}</text>
+    </g> : <g transform={`translate(540 1075)`} opacity={soft}>
       <rect x={-sw / 2} y={-34} width={sw} height={68} rx={34} fill={C.ink} opacity={0.5} />
       <text x={0} y={sfs * 0.36} textAnchor="middle" fontFamily={SANS} fontWeight={800} fontSize={sfs} fill={C.cream}>{softT}</text>
-    </g>
+    </g>}
   </g>;
 };
 

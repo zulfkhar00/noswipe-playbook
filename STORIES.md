@@ -918,6 +918,8 @@ Wind-down rule: two parts in a row on the floor -> finale, not a fade.
 |---|---|---|---|
 | 1a | The stranger in the returns line swipes too. Part 1 | `specs/stories/returns-ep1.json` | `Returns1` hook a |
 | 1b | She caught me swiping in the returns line. Part 1 | same | `Returns1` hook b |
+| 2a | The girl I like is reading my return slip. Part 2 | `specs/stories/returns-ep2.json` | `Returns2` hook a |
+| 2b | I got caught swiping. Now she reads my slip. Part 2 | same | `Returns2` hook b |
 
 **What happened (part 1, nightly for 2026-11-28):** 35.5 s, vote up ~25 s, end card 32.0 s. Frame 1: RETURNS sign, both phones lit mid-swipe
 at the screen edges, the big yellow slip "REASON FOR RETURN: ____" centre; hook a "the stranger in the returns line swipes too." / b "she caught
@@ -926,3 +928,49 @@ for a first date. then I bailed.") -> "i cancelled / twice." -> shared laugh -> 
 KEEP IT SIMPLE. vs B I WASN'T READY. / YET. Blind check 1 round: clarity 7, hook a 6 / b 8, satisfaction 6, want_next 7. Open (polish for P2):
 phones at frame edges are blurred, teal pen on yellow is low contrast, her gift box and white tote read oddly, A's second line reads as an
 instruction, soft end line sits at y~1075 (safe, small). **Part 2 (One line):** B wins (planned), A plays first and fails.
+
+**Part 2 (One line), nightly 2026-11-29:** 36.0 s, vote up 26.0 s, end card 32.0 s (soft line two lines, Anton 54 px, y 945-1135). P1 vote B
+(I WASN'T READY. / YET.) won. Take 1 (A): NOT MY SIZE. / KEEP IT SIMPLE. -> the clerk hands him the same mint shirt one size up -> VOID +
+reversed beam. Take 2 (B): she writes "yet counts. / take your time." (pen #0A5F63) -> ACCEPTED -> cliff EXCHANGE or STORE CREDIT.
+Vote A STORE CREDIT. / HER PICK. vs B EXCHANGE. / ANOTHER SHIRT. **A planned to win.** P3 (Jam): B plays first and fails on him (a third
+mint shirt, register freezes, two tagged bags), then A carries on.
+Blind check 1 round: clarity 7, hook a 5 / b 7, satisfaction 7, want_next 6. Open for P3: the clerk's slip shows no lines at 20.4 s; her
+eyebrow raise isn't visible at 10.2 s; his garment bag hangs from the sign in frame 1; "HER PICK." needs a beat that says she gets to choose.
+
+## Season 14 · Inside Is Blank (silent card-aisle romance, blank-inside holiday card)
+
+**Logline:** In a drugstore holiday card aisle, two strangers wait over one open card, both swiping. Its inside is blank, and they write on it one short line at a time.
+
+**Why this season:** runs beside Reason for Return, replacing Pie for Two (ended 2026-11-28) (picked pitch 1 of 5 on 2026-11-29; kept for later: Shelf Four office fridge, Wrong Name cup pickup, Four Frames photo booth, Smells Like candle shop). Keeps the apps-visible opener (ONE strip, two big faces, both phones lit mid-swipe with generic glow, one big bright device) in a holiday setting everyone has stood in. The device is the hook: a huge open card with a gold BLANK INSIDE seal. No real store or brand names, no app UI.
+
+| | Look | How they write |
+|---|---|---|
+| Him (name withheld until part 6: NOAH) | red-and-cream reindeer-knit sweater, bed hair, flushed ears, marker cap in his teeth | plum marker (Permanent Marker), ALL CAPS, short and nervy |
+| Her (name withheld until part 6: IVY) | mustard duffle coat, coral earmuffs, side braid, wrapping-paper roll, teal-case phone | blue pen (Caveat 700), lowercase, dry and kind |
+| The stock clerk | teal apron, price gun, adult, deadpan, background only | nothing: the straight man (PA ding-dong) |
+
+**Device:** one holiday card with a blank right panel. Lines are 18 characters or fewer, two per answer, no parentheses. A card with a line is always a whole-frame insert (~800 px wide, centred near y=760). His joke: he writes the same line every year and swiped instead of calling his mum. Never "she ghosted me".
+
+**Look and sound:** cut cardstock with embossed shadows, gold-foil glints and deckled edges; no outlines, so not the returns look. Plum ink #2A1245, berry wall #8E2F7A, foil gold #F4B72C, peppermint #FF5F7E, ivory #FBF3E2, pistachio #BFE07A, frost #CFE6FF, pen blue #2457D6, mustard coat #D9A21B. Strips are ivory shelf-tag stickers with a gold-foil border (Nunito Sans 900); foil and print Gelasio 700; his Permanent Marker, her Caveat 700; vote letters and end card Anton. All text at least 44 px. **Signature transition: the card fold** (the frame folds open on a vertical hinge with a foil glint; from part 2 a SEALED stamp slams and the fold runs backwards as the rewind). Sound: music-box and toy-piano carol (an original tune) at 100 bpm with sleigh-bell shaker and upright bass; a tinny chip sting on each card fold; ducks to store hum plus one music-box note for the shared moment; PA ding-dong, pen-cap clicks, rack squeaks. Code `src/stories/inside/{world,ep1}.tsx`; spec `specs/stories/inside-ep1.json`.
+
+**Arc (6 parts; every part stands alone; from part 2 the losing option plays first, fails on him, SEALED and a backwards fold "rewind. take 2.", then the winner):**
+1. **Blank.** He writes MERRY / CHRISTMAS.; she asks for "one real / thing?"; his CALL MUM sticky (THU FRI SUN crossed out); "mine's for dad. / also blank."; shared laugh; phones into pockets; she hands him her pen. Vote A LOVE YOU. / SEE YOU SOON. vs B SORRY I DIDN'T / CALL. DINNER? **B planned to win.**
+2. **Swap.** A: she asks "when?" and the crossed-out chips flutter back; rewind. B: his honest line, ears red; she slides her dad's card over: "trade?" Cliff: whose line goes first.
+3. **Won't shut up.** A musical card plays its carol and won't stop in the quiet store; no phones, a hush-hush plan to silence it.
+4. **Stamp.** Envelope and stamp. Optional NoSwipe mention 1 (gag only: the stock clerk's phone chimes it; skip if it reads as a plug).
+5. **Last card.** The rack empties before closing; her dad's card is still blank.
+6. **Two names.** Finale: both names on one card, the BLANK INSIDE seal peeled. No vote. End card "inside is blank · the end".
+
+**Posting:** end card "inside is blank · part 2 · A or B" (never "tomorrow") + soft "tired of swiping? noswipe.app · link in bio" (~46 px, y 940-1020, at least 1.5 s). Wind-down rule: two parts in a row on the floor -> finale, not a fade.
+
+| Ep | Title | Spec | Composition |
+|---|---|---|---|
+| 1a | The stranger in my card aisle swipes too. Part 1 (48) | `specs/stories/inside-ep1.json` | `Inside1` hook a |
+| 1b | She caught me swiping over a blank card. Part 1 (47) | same | `Inside1` hook b |
+
+**What happened (part 1, nightly for 2026-11-29):** 36.0 s, vote up ~25 s, end card 32.0 s (soft line 46 px). Code `src/stories/inside/{world,ep1}.tsx`,
+audio `python3 generate_inside_audio.py inside-ep1` (original music-box tune, 100 bpm). Quick 0.22 s card-fold wipes on every shot change plus the
+24.6 s fold to the vote. Blind check 1 round: clarity 7, hook a 5 / b 6, satisfaction 4, want_next 6. Open (polish for P2): the shared laugh at
+15.5 s has no caption and could read as laughing at him; "we read every card. none said it." lacks a setup; "DINNER?" is ambiguous (with mum,
+or with her?) - P2 should make it dinner with his mum and let her be the one who smiles at it; THU FRI SUN on the sticky is small; the soft
+end pill is small and dark.
